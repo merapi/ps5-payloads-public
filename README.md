@@ -16,8 +16,8 @@ https://raw.githubusercontent.com/merapi/ps5-payloads-public/main/payloads.json
 
 | Payload | Version | Category | Description |
 | :--- | :--- | :--- | :--- |
-| ELF State Notifier (`ps5-cluster-elf-notifier.elf`) | v1.0.1 | Monitoring & Debugging | Broadcasts UDP `ELF1-LOADED` on port 4210 when autoload starts. |
-| Linux Failed Notifier (`ps5-cluster-linux-failed.elf`) | v1.0.0 | Monitoring & Debugging | Place after PS5 Linux in Autoload; broadcasts UDP `LINUX-FAILED` if Linux loader returns to OrbisOS. |
+| ELF State Notifier (`ps5-cluster-elf-notifier.elf`) | v1.0.2 | Monitoring & Debugging | Broadcasts UDP `ELF1-LOADED` on port 4210 when autoload starts. |
+| Linux Failed Notifier (`ps5-cluster-linux-failed.elf`) | v1.0.1 | Monitoring & Debugging | Place after PS5 Linux in Autoload; broadcasts UDP `LINUX-FAILED` if Linux loader returns to OrbisOS. |
 
 ## Updating a Payload
 

@@ -6,24 +6,24 @@
       "name": "ELF State Notifier (Stage 1)",
       "filename": "ps5-cluster-elf-notifier.elf",
       "url": "https://raw.githubusercontent.com/merapi/ps5-payloads-public/main/payloads/ps5-cluster-elf-notifier.elf",
-      "version": "v1.0.1",
+      "version": "v1.0.2",
       "description": "Broadcasts a UDP ELF1-LOADED magic packet over LAN (port 4210) when the jailbreak/autoload sequence starts.",
       "category": "Monitoring & Debugging",
       "author": "merapi",
       "last_update": "2026-12-20",
-      "checksum": "c2877ca95302ba10176d86f27f8cd0837e297736e57d17d920ef4fd2be9626f6"
+      "checksum": "39759f27f46aa6d6ebbb817a346cac356ecf714098b593eb29d3fe12d268cba4"
     },
     {
       "id": "ps5-cluster-linux-failed",
       "name": "Linux Failed Notifier (Post-Linux)",
       "filename": "ps5-cluster-linux-failed.elf",
       "url": "https://raw.githubusercontent.com/merapi/ps5-payloads-public/main/payloads/ps5-cluster-linux-failed.elf",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "description": "Place after the PS5 Linux payload in PLDMGR Autoload. Broadcasts UDP LINUX-FAILED (port 4210) if the Linux loader fails and returns to OrbisOS.",
       "category": "Monitoring & Debugging",
       "author": "merapi",
       "last_update": "2026-12-20",
-      "checksum": "ff93038b29feff9c283e3aff52ba7c3cc359fc6c96127c7f6aa4b7d6b9be78c9"
+      "checksum": "c9a7a8209c03d41c2b2693f69b691489be563724a8978fce2e746a7330739851"
     }
   ]
 }
