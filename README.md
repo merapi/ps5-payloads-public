@@ -16,12 +16,13 @@ https://raw.githubusercontent.com/merapi/ps5-payloads-public/main/payloads.json
 
 | Payload | Version | Category | Description |
 | :--- | :--- | :--- | :--- |
-| ELF State Notifier (`ps5-cluster-elf-notifier.elf`) | v1.0.0 | Monitoring & Debugging | Broadcasts a UDP `ELF1-LOADED` packet on port 4210 when loaded. |
+| ELF State Notifier (`ps5-cluster-elf-notifier.elf`) | v1.0.1 | Monitoring & Debugging | Broadcasts UDP `ELF1-LOADED` on port 4210 when autoload starts. |
+| Linux Failed Notifier (`ps5-cluster-linux-failed.elf`) | v1.0.0 | Monitoring & Debugging | Place after PS5 Linux in Autoload; broadcasts UDP `LINUX-FAILED` if Linux loader returns to OrbisOS. |
 
 ## Updating a Payload
 
 Copy the newly built `.elf` into `payloads/`, recalculate its SHA-256 checksum, and update `checksum`, `version`, and `last_update` in `payloads.json`:
 
 ```bash
-shasum -a 256 payloads/ps5-cluster-elf-notifier.elf
+shasum -a 256 payloads/*.elf
 ```
